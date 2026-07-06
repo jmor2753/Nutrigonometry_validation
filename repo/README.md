@@ -7,8 +7,7 @@ to reproduce the analyses, figures, and tables in:
 
 > Morimoto, J. (*in review*). Formalising statistical inference for
 > Nutrigonometry: bootstrap confidence intervals for the angular
-> separation between nutritional optima. *Methods in Ecology and
-> Evolution*.
+> separation between nutritional optima.
 
 The Nutrigonometry model quantifies the strength of nutritional
 trade-offs between life-history traits by computing the angular
@@ -83,15 +82,13 @@ version numbers.
 | `MASS` | 7.3-65 | statistical utilities |
 | `dplyr` | 1.2.1 | data manipulation |
 | `tidyr` | 1.3.1 | data reshaping |
-| `OptimaRegion` | 1.2 | comparison with Del Signore et al. (2022) |
 
 Install all at once with:
 
 ```r
 install.packages(c(
   "ggplot2", "ggdendro", "ggrepel", "gridExtra", "reshape2",
-  "patchwork", "viridis", "boot", "MASS", "dplyr", "tidyr",
-  "OptimaRegion"
+  "patchwork", "viridis", "boot", "MASS", "dplyr", "tidyr"
 ))
 ```
 
@@ -222,8 +219,7 @@ If you use this code, please cite the paper:
 
 > Morimoto, J. (*in review*). Formalising statistical inference for
 > Nutrigonometry: bootstrap confidence intervals for the angular
-> separation between nutritional optima. *Methods in Ecology and
-> Evolution*.
+> separation between nutritional optima. 
 
 And the original Nutrigonometry papers:
 
@@ -236,7 +232,7 @@ And the original Nutrigonometry papers:
 
 ## Contact
 
-Juliano Morimoto — j.morimoto@abdn.ac.uk  
+Juliano Morimoto — juliano.morimoto@abdn.ac.uk  
 Institute of Mathematics, University of Aberdeen, Scotland, UK
 
 ---
